@@ -3,20 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy</title>
+<title>Privacy Policy | Reaction Video Uploader</title>
+<meta name="description" content="Reaction Video Uploader posts the owner's manga reader-reaction videos to their own YouTube channel and TikTok account.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Privacy Policy | Reaction Video Uploader">
+<meta property="og:image" content="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png" alt="" width="40" height="40">Reaction Video Uploader</a>
+  <nav><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</div></header>
 <main>
-<header>
-  <h1>Privacy Policy</h1>
-  <nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
-</header>
-<p>Last updated: 2026-11-19 (TikTok added)</p>
+<h1>Privacy Policy</h1>
+<p>Last updated: 2026-12-05</p>
 
 <p>This Privacy Policy describes how Reaction Video Uploader ("the tool") handles information.
-The tool is a private, internal tool used only by the owner of a single YouTube channel.</p>
-<p class="ja">このプライバシーポリシーは、Reaction Video Uploader（以下「本ツール」）の情報の扱いを説明します。本ツールは1つのYouTubeチャンネルの持ち主だけが使う内部ツールです。</p>
+The tool is used by the creator of the reaction videos to post to their own YouTube channel and TikTok account.</p>
+<p class="ja">このプライバシーポリシーは、Reaction Video Uploader（以下「本ツール」）の情報の扱いを説明します。本ツールは、反応集動画の作り手が自分のYouTubeチャンネルとTikTokアカウントに投稿するために使います。</p>
 
 <h2>YouTube API Services</h2>
 <p>The tool uses YouTube API Services. By using the tool, the user agrees to the
@@ -34,7 +41,7 @@ Google's handling of data is described in the
 <h2>Information the tool accesses / 扱う情報</h2>
 <ul>
   <li>An OAuth 2.0 access token and refresh token for the owner's Google account, limited to the
-    <code>youtube.upload</code> scope.<br><span class="ja">持ち主のGoogleアカウントのOAuth 2.0のトークン（youtube.upload の権限のみ）。</span></li>
+    <code>youtube.upload</code> and <code>youtube</code> scopes.<br><span class="ja">持ち主のGoogleアカウントのOAuth 2.0のトークン（youtube.upload・youtube の権限）。</span></li>
   <li>The IDs and URLs of the videos the tool uploaded, returned by the API.<br><span class="ja">本ツールが投稿した動画のIDとURL。</span></li>
   <li>For TikTok: an OAuth access token and refresh token for the owner's TikTok account (scopes <code>user.info.basic</code>,
     <code>video.upload</code>, <code>video.publish</code>), the account's display name and open ID, the posting options returned by the
@@ -58,10 +65,15 @@ Deleting the locally stored token files removes all stored authorization data.</
 <p class="ja">Googleの許可はGoogleのセキュリティ設定ページから、TikTokの許可はTikTokアプリの「設定とプライバシー」→「セキュリティ」→「アプリとサービスの権限」から、いつでも取り消せます。パソコンに保存したトークンのファイルを消すと、保存した許可の情報はすべて消えます。</p>
 
 <h2>Contact / 連絡先</h2>
-<p>Questions about this policy can be sent through the Issues page of the repository that hosts this site.</p>
-<p class="ja">このポリシーについてのお問い合わせは、このサイトのリポジトリの Issues からお願いします。</p>
+<p>Questions about this policy can be sent through the <a href="contact.html">Contact</a> page.</p>
+<p class="ja">このポリシーについてのお問い合わせは、<a href="contact.html">Contact</a> のページからお願いします。</p>
 
-<footer>This tool uses YouTube API Services and TikTok for Developers APIs. YouTube is a trademark of Google LLC. TikTok is a trademark of ByteDance Ltd.</footer>
 </main>
+<footer class="site-footer"><div class="inner">
+  <nav><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+  <div>&copy; 2026 Reaction Video Uploader. This tool uses YouTube API Services and TikTok for Developers APIs.
+  YouTube is a trademark of Google LLC. TikTok is a trademark of ByteDance Ltd.
+  This site is not affiliated with or endorsed by Google or TikTok.</div>
+</div></footer>
 </body>
 </html>

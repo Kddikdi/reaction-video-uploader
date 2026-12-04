@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works | Reaction Video Uploader</title>
+<meta name="description" content="Reaction Video Uploader posts the owner's manga reader-reaction videos to their own YouTube channel and TikTok account.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="How it works | Reaction Video Uploader">
+<meta property="og:image" content="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png" alt="" width="40" height="40">Reaction Video Uploader</a>
+  <nav><a href="index.html">Home</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</div></header>
+<main>
+<h1>How it works</h1>
+<p>This page shows the full posting flow, from signing in to TikTok to the confirmed post.</p>
+<p class="ja">TikTokへのログインから、確定して投稿するまでの流れです。</p>
+
+<ol class="steps">
+  <li><h3>Sign in with TikTok / TikTokでログイン</h3>
+    <p>The creator opens the tool and clicks "Log in with TikTok". TikTok's authorization page asks the creator to allow
+    <code>user.info.basic</code>, <code>video.upload</code> and <code>video.publish</code>.</p>
+    <p class="ja">「TikTokでログイン」を押すと、TikTokの許可の画面が開き、本人が権限を許可します。</p>
+    <figure><img src="img/login.png" alt="Login screen with the Log in with TikTok button"></figure></li>
+
+  <li><h3>Choose a video / 動画を選ぶ</h3>
+    <p>The signed-in account's name and avatar are shown at the top (from <code>creator_info</code>).
+    The creator picks one of their finished videos.</p>
+    <p class="ja">ログインしたアカウントの名前とアイコンを上に出し、本人が投稿する動画を選びます。</p>
+    <figure><img src="img/select.png" alt="Video selection screen"></figure></li>
+
+  <li><h3>Review and confirm / 内容を確かめて確定</h3>
+    <p>The confirmation screen shows the video preview and editable caption, and asks the creator to:</p>
+    <ul>
+      <li>choose the privacy level from the options TikTok returns for the account (nothing is selected by default),</li>
+      <li>choose whether to allow comments, Duet and Stitch (options disabled on the account are greyed out),</li>
+      <li>declare commercial content ("Your brand" / "Branded content") when applicable,</li>
+      <li>agree to TikTok's Music Usage Confirmation, and choose the posting date and time.</li>
+    </ul>
+    <p class="ja">プレビューとキャプションを出し、公開範囲（初期値なし）・コメント／デュエット／ステッチ・宣伝の申告・音楽の利用確認・投稿日時を本人が選びます。</p>
+    <figure><img src="img/confirm.png" alt="Confirmation screen"></figure></li>
+
+  <li><h3>Post / 投稿</h3>
+    <p>Only after the creator presses "Confirm and post", the video is posted with the Content Posting API at the chosen time,
+    or sent to the creator's TikTok inbox as a draft. The creator can check the status of each post in the tool,
+    and it may take a few minutes for a post to appear on the profile.</p>
+    <p class="ja">本人が「確定して投稿・予約する」を押したときだけ、選んだ日時に投稿するか、下書きとして受信箱に送ります。状態はツールで確かめられます。</p></li>
+</ol>
+
+<h2>YouTube</h2>
+<p>For YouTube, the tool uploads the creator's finished video with its title, description, tags and thumbnail
+(<code>videos.insert</code>, <code>thumbnails.set</code>) and sets the publish time (<code>status.publishAt</code>).</p>
+<p class="ja">YouTubeでは、完成した動画をタイトル・説明文・タグ・サムネイル付きで投稿し、公開時刻を予約します。</p>
+</main>
+<footer class="site-footer"><div class="inner">
+  <nav><a href="index.html">Home</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+  <div>&copy; 2026 Reaction Video Uploader. This tool uses YouTube API Services and TikTok for Developers APIs.
+  YouTube is a trademark of Google LLC. TikTok is a trademark of ByteDance Ltd.
+  This site is not affiliated with or endorsed by Google or TikTok.</div>
+</div></footer>
+</body>
+</html>

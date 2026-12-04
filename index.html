@@ -4,51 +4,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reaction Video Uploader</title>
+<meta name="description" content="Reaction Video Uploader posts the owner's manga reader-reaction videos to their own YouTube channel and TikTok account.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Reaction Video Uploader">
+<meta property="og:image" content="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="index.html"><img src="icon.png" alt="" width="40" height="40">Reaction Video Uploader</a>
+  <nav><a href="index.html" aria-current="page">Home</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</div></header>
 <main>
-<header>
-  <h1>Reaction Video Uploader</h1>
-  <nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
-</header>
+<section class="hero">
+  <img src="icon.png" alt="Reaction Video Uploader icon" width="160" height="160">
+  <div>
+    <h1>Post your manga reaction videos to YouTube and TikTok, safely and on schedule</h1>
+    <p>Reaction Video Uploader is a desktop web tool for a video creator who makes manga reader-reaction videos.
+    It takes the creator's finished videos and posts them to the creator's own YouTube channel and TikTok account,
+    always after the creator has reviewed and confirmed every setting on a confirmation screen.</p>
+    <p class="ja">Reaction Video Uploader は、漫画の読者の反応集動画を作っているクリエイターが、完成した自分の動画を自分のYouTubeチャンネルとTikTokアカウントに投稿するためのツールです。投稿の前に必ず確認画面で本人が設定を確かめ、確定してから投稿します。</p>
+    <a class="button" href="how-it-works.html">See how it works</a>
+    <a class="button secondary" href="faq.html">FAQ</a>
+  </div>
+</section>
 
-<p>Reaction Video Uploader is a private, internal tool used only by the owner of a single YouTube channel and TikTok account.
-It uploads the owner's own manga reader-reaction videos to the owner's own YouTube channel
-using the <strong>YouTube Data API</strong> (YouTube API Services), and to the owner's own TikTok account
-using the <strong>TikTok Content Posting API</strong> (with Login Kit).</p>
-<p class="ja">Reaction Video Uploader は、1つのYouTubeチャンネルの持ち主だけが使う内部ツールです。
-持ち主が作った漫画の反応集動画を、YouTube Data API（YouTube API Services）で持ち主自身のYouTubeチャンネルに、TikTok Content Posting API（Login Kit）で持ち主自身のTikTokアカウントに投稿します。</p>
+<h2>Features / できること</h2>
+<div class="grid">
+  <div class="card"><h3>Sign in with TikTok</h3>
+    <p>The creator signs in with their own TikTok account through TikTok Login Kit (OAuth 2.0). The account name and avatar are shown on every screen.<br><span class="ja">TikTokのLogin Kitで本人のアカウントにログインし、アカウント名とアイコンを常に表示します。</span></p></div>
+  <div class="card"><h3>Confirmation before posting</h3>
+    <p>Video preview, caption, privacy level (chosen by the creator, no default), comment / Duet / Stitch settings, commercial content disclosure and TikTok's Music Usage Confirmation.<br><span class="ja">プレビュー・キャプション・公開範囲（初期値なし）・コメント等・宣伝の申告・音楽の利用確認を出します。</span></p></div>
+  <div class="card"><h3>Post at the chosen time</h3>
+    <p>Confirmed videos are posted with the TikTok Content Posting API at the date and time the creator chose, or sent to the TikTok inbox as drafts.<br><span class="ja">確定した動画を、本人が選んだ日時に投稿するか、TikTokの受信箱（下書き）に送ります。</span></p></div>
+  <div class="card"><h3>YouTube scheduled publishing</h3>
+    <p>Uploads the video with its title, description, tags and thumbnail to the creator's YouTube channel with the YouTube Data API, and schedules the publish time.<br><span class="ja">YouTube Data APIで、タイトル・説明文・タグ・サムネイル付きで投稿し、公開時刻を予約します。</span></p></div>
+</div>
 
-<h2>What it does / できること</h2>
+<h2>Screens / 画面</h2>
+<div class="grid">
+  <figure class="card"><img src="img/select.png" alt="Video selection screen showing the signed-in TikTok account">
+    <figcaption>Choose a video. The signed-in TikTok account is always shown at the top.</figcaption></figure>
+  <figure class="card"><img src="img/confirm.png" alt="Confirmation screen with privacy level, interaction settings and commercial content disclosure">
+    <figcaption>Confirm the caption, privacy level, comment / Duet / Stitch and commercial content disclosure.</figcaption></figure>
+</div>
+<p><a href="how-it-works.html">See every step of the posting flow &rarr;</a></p>
+
+<h2>Who uses it / 使う人</h2>
+<p>The tool is operated by the creator of the reaction videos for their own YouTube channel and TikTok account.
+It only accesses the account the creator authorized, and it never posts anything the creator has not confirmed.
+It does not access other users' data.</p>
+<p class="ja">反応集動画の作り手が、自分のYouTubeチャンネルとTikTokアカウントのために使います。本人が許可したアカウントにだけアクセスし、本人が確定していないものは投稿しません。ほかのユーザーのデータには触れません。</p>
+
+<h2>Data and permissions / データと権限</h2>
 <ul>
-  <li>Uploads a finished video with its title, description, tags and custom thumbnail
-    (<code>videos.insert</code>, <code>thumbnails.set</code>).<br><span class="ja">完成した動画を、タイトル・説明文・タグ・サムネイルを付けて投稿します。</span></li>
-  <li>Schedules the video to be published at a fixed time each day (<code>status.publishAt</code>).<br><span class="ja">毎日決まった時刻に公開されるよう予約します。</span></li>
-  <li>Requests only the <code>https://www.googleapis.com/auth/youtube.upload</code> scope.<br><span class="ja">使う権限は動画の投稿（youtube.upload）だけです。</span></li>
+  <li>TikTok scopes: <code>user.info.basic</code>, <code>video.upload</code>, <code>video.publish</code>.</li>
+  <li>YouTube scopes: <code>youtube.upload</code> and <code>youtube</code> (to set the thumbnail and check the publish status of the creator's own videos).</li>
+  <li>Access tokens are stored only on the creator's own computer and can be revoked at any time. See the <a href="privacy.html">Privacy Policy</a>.</li>
 </ul>
-
-<h2>TikTok</h2>
-<ul>
-  <li>Before each post, the tool shows a confirmation screen with the owner's TikTok account name, the video preview and caption,
-    a privacy level that the owner chooses (no default), the comment / Duet / Stitch settings, the commercial content disclosure
-    and TikTok's Music Usage Confirmation. Nothing is posted until the owner confirms.<br><span class="ja">投稿の前に、TikTokのアカウント名・動画のプレビューとキャプション・本人が選ぶ公開範囲（最初からは決めない）・コメント／デュエット／ステッチの設定・宣伝の申告・TikTokの音楽の利用確認を出した確認画面を表示し、本人が確定するまで投稿しません。</span></li>
-  <li>Videos the owner confirmed are posted at the time the owner chose (Direct Post), or sent to the owner's TikTok inbox as drafts.<br><span class="ja">確定した動画は、本人が選んだ日時に投稿するか、TikTokの受信箱（下書き）に送ります。</span></li>
-  <li>Uses the <code>user.info.basic</code>, <code>video.upload</code> and <code>video.publish</code> scopes only.<br><span class="ja">使う権限は user.info.basic・video.upload・video.publish だけです。</span></li>
-</ul>
-
-<h2>Who can use it / 使う人</h2>
-<p>Only the channel owner, who authorizes the tool with their own Google and TikTok accounts through OAuth 2.0.
-The tool is not offered, sold or distributed to anyone else, and it does not access other users' data.</p>
-<p class="ja">使うのはチャンネルの持ち主だけで、本人のGoogleアカウントでOAuth 2.0の許可をして使います。ほかの人には提供・販売・配布せず、ほかのユーザーのデータにも触れません。</p>
-
-<p>By using this tool, the user agrees to be bound by the
-<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
-<a href="https://www.tiktok.com/legal/terms-of-service">TikTok Terms of Service</a>.
-See also our <a href="privacy.html">Privacy Policy</a> and the
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-
-<footer>This tool uses YouTube API Services and TikTok for Developers APIs. YouTube is a trademark of Google LLC. TikTok is a trademark of ByteDance Ltd. This site is not affiliated with or endorsed by Google or TikTok.</footer>
 </main>
+<footer class="site-footer"><div class="inner">
+  <nav><a href="index.html" aria-current="page">Home</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+  <div>&copy; 2026 Reaction Video Uploader. This tool uses YouTube API Services and TikTok for Developers APIs.
+  YouTube is a trademark of Google LLC. TikTok is a trademark of ByteDance Ltd.
+  This site is not affiliated with or endorsed by Google or TikTok.</div>
+</div></footer>
 </body>
 </html>
